@@ -2,7 +2,15 @@
 
 A theme library that brings the look of [Modern UI for WPF (MUI)](https://github.com/kozw/mui) to [Avalonia](https://avaloniaui.net/).
 
-<a href="sample-demo.png"><img src="sample-demo.png" alt="Xcalibur.Avalonia.ModernUI applied to the demo application (click for full size)" width="480"></a>
+<a href="samples/sample-demo.png"><img src="samples/sample-demo.png" alt="Xcalibur.Avalonia.ModernUI applied to the demo application (click for full size)" width="480"></a>
+
+<a href="samples/sample-demo-2.png"><img src="samples/sample-demo-2.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 2 (click for full size)" width="480"></a>
+
+<a href="samples/sample-demo-3.png"><img src="samples/sample-demo-3.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 3 (click for full size)" width="480"></a>
+
+<a href="samples/sample-demo-4.png"><img src="samples/sample-demo-4.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 4 (click for full size)" width="480"></a>
+
+<a href="samples/sample-demo-5.png"><img src="samples/sample-demo-5.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 5 (click for full size)" width="480"></a>
 
 Only the **styling** is ported: flat, square controls, a fixed `#1ba1e2` accent, Segoe UI typography and Light/Dark variants. There are no custom controls, no BBCode, no converters and no navigation framework. Everything is a standard Avalonia control that has been restyled.
 

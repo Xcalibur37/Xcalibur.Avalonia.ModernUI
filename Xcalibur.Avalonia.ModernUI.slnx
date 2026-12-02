@@ -4,8 +4,7 @@
     <File Path="LICENSE" />
     <File Path="NOTICE" />
     <File Path=".gitignore" />
-    <File Path="sample-demo.png" />
   </Folder>
-  <Project Path="Xcalibur.Avalonia.ModernUI/Xcalibur.Avalonia.ModernUI.csproj" />
   <Project Path="Xcalibur.Avalonia.ModernUI.Demo/Xcalibur.Avalonia.ModernUI.Demo.csproj" />
+  <Project Path="Xcalibur.Avalonia.ModernUI/Xcalibur.Avalonia.ModernUI.csproj" />
 </Solution>
