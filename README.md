@@ -2,6 +2,8 @@
 
 A theme library that brings the look of [Modern UI for WPF (MUI)](https://github.com/kozw/mui) to [Avalonia](https://avaloniaui.net/).
 
+<a href="sample-demo.png"><img src="sample-demo.png" alt="Xcalibur.Avalonia.ModernUI applied to the demo application (click for full size)" width="480"></a>
+
 Only the **styling** is ported: flat, square controls, a fixed `#1ba1e2` accent, Segoe UI typography and Light/Dark variants. There are no custom controls, no BBCode, no converters and no navigation framework. Everything is a standard Avalonia control that has been restyled.
 
 The theme sits on top of `FluentTheme`. It overrides Fluent's palette and resource keys, and replaces Fluent's templates with custom `ControlTheme`s only where the look differs.

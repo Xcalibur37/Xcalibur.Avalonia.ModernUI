@@ -2,6 +2,8 @@
 
 A desktop showcase for the [`Xcalibur.Avalonia.ModernUI`](../README.md) theme. Run it to see every themed control in Light and Dark, and read its source as a reference for adopting the theme in your own application.
 
+<a href="../sample-demo.png"><img src="../sample-demo.png" alt="Screenshot of the Xcalibur.Avalonia.ModernUI demo application (click for full size)" width="480"></a>
+
 ## Requirements
 
 - .NET 11 SDK to build, because the demo targets both `net10.0` and `net11.0`. The built app runs on the .NET 10 or .NET 11 runtime.
