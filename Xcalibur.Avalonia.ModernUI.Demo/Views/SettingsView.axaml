@@ -1,0 +1,18 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 x:Class="Xcalibur.Avalonia.ModernUI.Demo.Views.SettingsView">
+  <ScrollViewer>
+	<StackPanel Margin="32,8,32,32" Spacing="12">
+	  <TextBlock Classes="title" Text="Settings" />
+	  <TextBlock Classes="heading2" Text="Appearance" />
+	  <TextBlock Text="Theme" />
+	  <StackPanel Spacing="4">
+		<RadioButton x:Name="LightOption" GroupName="theme" Content="Light" IsCheckedChanged="OnThemeChanged" />
+		<RadioButton x:Name="DarkOption" GroupName="theme" Content="Dark" IsCheckedChanged="OnThemeChanged" />
+		<RadioButton x:Name="SystemOption" GroupName="theme" Content="Follow system" IsCheckedChanged="OnThemeChanged" />
+	  </StackPanel>
+	  <TextBlock Classes="small" Foreground="{DynamicResource ModernTextMuted}"
+				 Text="The accent colour is fixed at #1ba1e2." />
+	</StackPanel>
+  </ScrollViewer>
+</UserControl>

@@ -1,0 +1,48 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 x:Class="Xcalibur.Avalonia.ModernUI.Demo.Views.InputView">
+  <ScrollViewer>
+	<StackPanel Margin="24,8,32,32" Spacing="16">
+	  <TextBlock Classes="title" Text="Input" />
+
+	  <TextBlock Classes="heading2" Text="TextBox" />
+	  <StackPanel Spacing="8" HorizontalAlignment="Left">
+		<TextBox Width="260" Text="TextBox" />
+		<TextBox Width="260" PlaceholderText="Placeholder" />
+		<TextBox Width="260" Text="Disabled" IsEnabled="False" />
+		<TextBox Width="260" Text="Secret" PasswordChar="●" />
+		<TextBox Width="260" Height="80" AcceptsReturn="True" TextWrapping="Wrap" Text="Multiline text box.&#10;Second line." />
+	  </StackPanel>
+
+	  <TextBlock Classes="heading2" Text="ComboBox" />
+	  <StackPanel Orientation="Horizontal" Spacing="8">
+		<ComboBox Width="160" SelectedIndex="0">
+		  <ComboBoxItem>One</ComboBoxItem>
+		  <ComboBoxItem>Two</ComboBoxItem>
+		  <ComboBoxItem>Three</ComboBoxItem>
+		</ComboBox>
+		<ComboBox Width="160" SelectedIndex="0" IsEnabled="False">
+		  <ComboBoxItem>Disabled</ComboBoxItem>
+		</ComboBox>
+	  </StackPanel>
+
+	  <TextBlock Classes="heading2" Text="Slider" />
+	  <StackPanel Spacing="8" HorizontalAlignment="Left">
+		<Slider Minimum="0" Maximum="100" Value="40" Width="300" />
+		<Slider Minimum="0" Maximum="100" Value="40" Width="300" IsEnabled="False" />
+	  </StackPanel>
+
+	  <TextBlock Classes="heading2" Text="ProgressBar" />
+	  <StackPanel Spacing="8" HorizontalAlignment="Left">
+		<ProgressBar Value="60" Width="300" />
+		<ProgressBar IsIndeterminate="True" Width="300" />
+	  </StackPanel>
+
+	  <TextBlock Classes="heading2" Text="Dates" />
+	  <StackPanel Orientation="Horizontal" Spacing="16">
+		<CalendarDatePicker />
+		<DatePicker />
+	  </StackPanel>
+	</StackPanel>
+  </ScrollViewer>
+</UserControl>

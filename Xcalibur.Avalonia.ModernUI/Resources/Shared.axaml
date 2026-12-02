@@ -1,0 +1,52 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+					xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+	<!-- Shape: everything is flat and square -->
+	<CornerRadius x:Key="ControlCornerRadius">0</CornerRadius>
+	<CornerRadius x:Key="OverlayCornerRadius">0</CornerRadius>
+
+	<!-- Window frame. Windows paints its own 1px line over the top row and rounds the corners (Windows 11); the frame follows both. -->
+	<OnPlatform x:Key="ModernWindowFrameMargin" x:TypeArguments="Thickness">
+		<On Options="Windows">0,1,0,0</On>
+		<On Options="Default">0</On>
+	</OnPlatform>
+	<OnPlatform x:Key="ModernWindowCornerRadius" x:TypeArguments="CornerRadius">
+		<On Options="Windows">8</On>
+		<On Options="Default">0</On>
+	</OnPlatform>
+
+	<!-- Typography -->
+	<FontFamily x:Key="ContentControlThemeFontFamily">Segoe UI, $Default</FontFamily>
+	<FontFamily x:Key="ModernLightFontFamily">Segoe UI Light, Segoe UI, $Default</FontFamily>
+	<FontFamily x:Key="ModernFixedFontFamily">Consolas, Cascadia Mono, Menlo, monospace</FontFamily>
+	<x:Double x:Key="ControlContentThemeFontSize">13</x:Double>
+	<x:Double x:Key="ModernSmallFontSize">11</x:Double>
+	<x:Double x:Key="ModernFixedFontSize">13.333</x:Double>
+	<x:Double x:Key="TabItemHeaderFontSize">15</x:Double>
+	<x:Double x:Key="ToolTipContentThemeFontSize">13</x:Double>
+
+	<!-- Metrics -->
+	<Thickness x:Key="ButtonPadding">16,3,16,5</Thickness>
+	<Thickness x:Key="ButtonBorderThemeThickness">1</Thickness>
+	<Thickness x:Key="ToggleButtonBorderThemeThickness">1</Thickness>
+	<Thickness x:Key="TextControlBorderThemeThickness">1</Thickness>
+	<Thickness x:Key="TextControlBorderThemeThicknessFocused">1</Thickness>
+	<Thickness x:Key="TextControlThemePadding">4,2,4,3</Thickness>
+	<x:Double x:Key="TextControlThemeMinHeight">23</x:Double>
+	<x:Double x:Key="TextControlThemeMinWidth">64</x:Double>
+	<Thickness x:Key="ComboBoxItemThemePadding">6,3,6,4</Thickness>
+	<Thickness x:Key="ListBoxItemPadding">6,3,6,4</Thickness>
+	<x:Double x:Key="ComboBoxThemeMinWidth">64</x:Double>
+	<x:Double x:Key="ScrollBarSize">17</x:Double>
+	<x:Double x:Key="ScrollBarButtonArrowIconFontSize">8</x:Double>
+	<x:Double x:Key="TreeViewItemMinHeight">22</x:Double>
+	<x:Double x:Key="TabItemMinHeight">32</x:Double>
+	<x:Double x:Key="MenuBarHeight">40</x:Double>
+	<Thickness x:Key="ToolTipBorderThemePadding">5,2,5,4</Thickness>
+	<Thickness x:Key="MenuFlyoutPresenterThemePadding">0</Thickness>
+	<Thickness x:Key="MenuFlyoutPresenterBorderThemeThickness">1</Thickness>
+	<Thickness x:Key="MenuFlyoutItemThemePaddingNarrow">12,4,12,5</Thickness>
+	<Thickness x:Key="MenuFlyoutScrollerMargin">0</Thickness>
+	<x:Double x:Key="DataGridSortIconMinWidth">24</x:Double>
+
+</ResourceDictionary>

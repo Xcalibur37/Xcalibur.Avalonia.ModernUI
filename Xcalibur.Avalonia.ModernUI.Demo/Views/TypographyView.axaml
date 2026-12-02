@@ -1,0 +1,25 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 x:Class="Xcalibur.Avalonia.ModernUI.Demo.Views.TypographyView">
+  <ScrollViewer>
+	<StackPanel Margin="24,8,32,32" Spacing="12">
+	  <TextBlock Classes="title" Text="Typography" />
+
+	  <TextBlock Classes="heading1" Text="Heading 1 (30)" />
+	  <TextBlock Classes="heading2" Text="Heading 2 (16 bold)" />
+	  <TextBlock Classes="heading3" Text="Heading 3 (13 bold)" />
+	  <TextBlock Text="Normal text (Segoe UI 13)" />
+	  <TextBlock Classes="small" Text="Small text (11)" />
+	  <TextBlock Classes="emphasis" Text="Emphasis (11 bold)" />
+	  <TextBlock Classes="fixed" Text="Fixed text (Consolas)" />
+
+	  <TextBlock Classes="heading2" Text="Links" Margin="0,12,0,0" />
+	  <HyperlinkButton Content="A hyperlink" NavigateUri="https://example.com" />
+	  <HyperlinkButton Content="A disabled hyperlink" IsEnabled="False" />
+
+	  <TextBlock Classes="heading2" Text="Separator" Margin="0,12,0,0" />
+	  <Separator />
+	  <TextBlock Text="Text below a separator" />
+	</StackPanel>
+  </ScrollViewer>
+</UserControl>

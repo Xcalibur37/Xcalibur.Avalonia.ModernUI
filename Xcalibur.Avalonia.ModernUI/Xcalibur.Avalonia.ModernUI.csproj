@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+		<Nullable>enable</Nullable>
+		<AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<Version>1.0.0</Version>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<Authors>Joshua Arzt</Authors>
+		<Company>Xcalibur Systems, LLC.</Company>
+		<Description>A theme library that brings the look of Modern UI for WPF (MUI) to Avalonia: Light and Dark palettes, a fixed accent, flat control themes and custom window chrome.</Description>
+		<Copyright>Copyright © 2006 - 2027, Xcalibur Systems, LLC - All Rights Reserved</Copyright>
+		<PackageProjectUrl>https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI.git</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageIcon>X_logo_512.png</PackageIcon>
+		<PackageTags>avalonia avaloniaui theme styles styling skin xaml axaml ui modern-ui metro modern fluent dark-theme light-theme controls desktop cross-platform dotnet csharp</PackageTags>
+		<PackageReleaseNotes>Initial release.</PackageReleaseNotes>
+		<PublishRepositoryUrl>true</PublishRepositoryUrl>
+		<EmbedUntrackedSources>true</EmbedUntrackedSources>
+		<PackageLicenseExpression></PackageLicenseExpression>
+		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+		<PackageLicenseFile>LICENSE</PackageLicenseFile>
+		<GenerateDocumentationFile>True</GenerateDocumentationFile>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<IncludeSymbols>true</IncludeSymbols>
+		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="LICENSE" Pack="true" PackagePath="\" />
+		<None Include="NOTICE" Pack="true" PackagePath="\" />
+		<None Include="README.md" Pack="true" PackagePath="\" />
+		<None Include="X_logo_512.png" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Avalonia" Version="12.2.1" />
+		<PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+		<PackageReference Include="Avalonia.Controls.DataGrid" Version="12.1.2" />
+	</ItemGroup>
+</Project>

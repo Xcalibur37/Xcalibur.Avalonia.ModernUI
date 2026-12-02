@@ -1,0 +1,74 @@
+<Styles xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+	<FluentTheme>
+		<FluentTheme.Palettes>
+			<ColorPaletteResources x:Key="Light"
+								   Accent="#1ba1e2"
+								   RegionColor="#ffffff"
+								   AltHigh="#ffffff"
+								   AltMediumHigh="#ffffff"
+								   AltMedium="#ffffff"
+								   AltMediumLow="#ffffff"
+								   AltLow="#ffffff"
+								   BaseHigh="#333333"
+								   BaseMediumHigh="#555555"
+								   BaseMedium="#717171"
+								   BaseMediumLow="#919191"
+								   BaseLow="#dddddd"
+								   ChromeLow="#dddddd"
+								   ChromeMediumLow="#dddddd"
+								   ChromeMedium="#cccccc"
+								   ChromeHigh="#cccccc"
+								   ChromeAltLow="#717171"
+								   ChromeDisabledLow="#919191"
+								   ChromeDisabledHigh="#cccccc"
+								   ListLow="#dddddd"
+								   ListMedium="#cccccc" />
+			<ColorPaletteResources x:Key="Dark"
+								   Accent="#1ba1e2"
+								   RegionColor="#252526"
+								   AltHigh="#252526"
+								   AltMediumHigh="#252526"
+								   AltMedium="#252526"
+								   AltMediumLow="#252526"
+								   AltLow="#252526"
+								   BaseHigh="#d1d1d1"
+								   BaseMediumHigh="#b1b1b1"
+								   BaseMedium="#919191"
+								   BaseMediumLow="#717171"
+								   BaseLow="#333333"
+								   ChromeLow="#333333"
+								   ChromeMediumLow="#333333"
+								   ChromeMedium="#3e3e42"
+								   ChromeHigh="#515151"
+								   ChromeAltLow="#d1d1d1"
+								   ChromeDisabledLow="#717171"
+								   ChromeDisabledHigh="#515151"
+								   ListLow="#3e3e42"
+								   ListMedium="#515151" />
+		</FluentTheme.Palettes>
+	</FluentTheme>
+
+	<StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.xaml" />
+
+	<StyleInclude Source="avares://Xcalibur.Avalonia.ModernUI/Styles/ModernStyles.axaml" />
+
+	<Styles.Resources>
+		<ResourceDictionary>
+			<ResourceDictionary.MergedDictionaries>
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Resources/Shared.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Resources/Light.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Resources/Dark.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/CheckRadio.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/ListBox.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/ScrollBar.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/TabControl.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/Menu.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/Window.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/WindowDecorations.axaml" />
+			</ResourceDictionary.MergedDictionaries>
+		</ResourceDictionary>
+	</Styles.Resources>
+
+</Styles>

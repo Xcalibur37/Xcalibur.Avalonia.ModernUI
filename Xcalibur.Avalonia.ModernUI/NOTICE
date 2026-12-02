@@ -1,0 +1,27 @@
+Xcalibur.Avalonia.ModernUI
+==========================
+
+This product is a derivative work. Its visual design (colours, metrics,
+typography, window chrome and control styling) is derived from:
+
+	Modern UI for WPF (MUI)
+	Copyright (c) First Floor Software
+	https://github.com/kozw/mui
+	Licensed under the Microsoft Public License (Ms-PL)
+
+Modern UI for WPF is a spin-off of XAML Spy (http://xamlspy.com).
+
+No source code from Modern UI for WPF's custom controls, BBCode parser,
+navigation framework or converters is included. Only the styling has been
+re-expressed for Avalonia UI using Avalonia's own ControlThemes and resources.
+
+The complete text of the Ms-PL is in the LICENSE file. If you distribute any
+portion of this work in source form, you must include that license and keep the
+copyright and attribution notices above.
+
+Third-party components used by this product, which are licensed separately by
+their authors:
+
+	Avalonia UI                     https://github.com/AvaloniaUI/Avalonia  (MIT)
+	Avalonia.Controls.DataGrid      https://github.com/AvaloniaUI/Avalonia.Controls.DataGrid  (MIT)
+	Avalonia.Fonts.Inter (demo)     Inter font, SIL Open Font License 1.1

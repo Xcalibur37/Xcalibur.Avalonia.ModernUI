@@ -1,0 +1,161 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+					xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+					x:CompileBindings="False">
+
+	<ControlTheme x:Key="ModernScrollBarThumb" TargetType="Thumb">
+		<Setter Property="Template">
+			<ControlTemplate>
+				<Border Name="PART_Outer"
+						Background="{DynamicResource ModernScrollBarThumbBackground}"
+						BorderBrush="{DynamicResource ModernScrollBarThumbBorder}"
+						BorderThickness="1">
+					<Border Name="PART_Inner"
+							Margin="4,0"
+							Background="{DynamicResource ModernScrollBarThumbForeground}" />
+				</Border>
+			</ControlTemplate>
+		</Setter>
+
+		<Style Selector="^:pointerover /template/ Border#PART_Outer">
+			<Setter Property="Background" Value="{DynamicResource ModernScrollBarThumbBackgroundHover}" />
+		</Style>
+		<Style Selector="^:pointerover /template/ Border#PART_Inner">
+			<Setter Property="Background" Value="{DynamicResource ModernScrollBarThumbForegroundHover}" />
+		</Style>
+		<Style Selector="^:pressed /template/ Border#PART_Outer">
+			<Setter Property="Background" Value="{DynamicResource ModernScrollBarThumbBackgroundDragging}" />
+		</Style>
+		<Style Selector="^:pressed /template/ Border#PART_Inner">
+			<Setter Property="Background" Value="{DynamicResource ModernScrollBarThumbForegroundDragging}" />
+		</Style>
+	</ControlTheme>
+
+	<ControlTheme x:Key="ModernScrollBarPageButton" TargetType="RepeatButton">
+		<Setter Property="Background" Value="Transparent" />
+		<Setter Property="Focusable" Value="False" />
+		<Setter Property="Template">
+			<ControlTemplate>
+				<Border Background="{TemplateBinding Background}" />
+			</ControlTemplate>
+		</Setter>
+	</ControlTheme>
+
+	<ControlTheme x:Key="ModernScrollBarLineButton" TargetType="RepeatButton">
+		<Setter Property="Background" Value="Transparent" />
+		<Setter Property="Focusable" Value="False" />
+		<Setter Property="TextElement.Foreground" Value="{DynamicResource ModernTextMuted}" />
+		<Setter Property="Template">
+			<ControlTemplate>
+				<ContentPresenter Name="PART_ContentPresenter"
+								  Background="{TemplateBinding Background}"
+								  Content="{TemplateBinding Content}"
+								  HorizontalContentAlignment="Center"
+								  VerticalContentAlignment="Center" />
+			</ControlTemplate>
+		</Setter>
+		<Style Selector="^:pointerover">
+			<Setter Property="TextElement.Foreground" Value="{DynamicResource ModernText}" />
+		</Style>
+		<Style Selector="^:pressed">
+			<Setter Property="TextElement.Foreground" Value="{DynamicResource ModernAccentBrush}" />
+		</Style>
+		<Style Selector="^:disabled">
+			<Setter Property="TextElement.Foreground" Value="{DynamicResource ModernButtonTextDisabled}" />
+		</Style>
+	</ControlTheme>
+
+	<ControlTheme x:Key="{x:Type ScrollBar}" TargetType="ScrollBar">
+		<Setter Property="MinWidth" Value="{DynamicResource ScrollBarSize}" />
+		<Setter Property="MinHeight" Value="{DynamicResource ScrollBarSize}" />
+		<Setter Property="Background" Value="{DynamicResource ModernScrollBarBackground}" />
+
+		<Style Selector="^:vertical">
+			<Setter Property="Template">
+				<ControlTemplate>
+					<Border Name="VerticalRoot" Background="{TemplateBinding Background}">
+						<Grid RowDefinitions="Auto,*,Auto">
+							<RepeatButton Name="PART_LineUpButton"
+										  Grid.Row="0"
+										  Theme="{StaticResource ModernScrollBarLineButton}"
+										  MinWidth="{DynamicResource ScrollBarSize}"
+										  Height="{DynamicResource ScrollBarSize}">
+								<PathIcon Data="M 0,4 L 4,0 L 8,4 Z" Width="8" Height="4" />
+							</RepeatButton>
+							<Track Grid.Row="1"
+								   Minimum="{TemplateBinding Minimum}"
+								   Maximum="{TemplateBinding Maximum}"
+								   Value="{TemplateBinding Value, Mode=TwoWay}"
+								   DeferThumbDrag="{TemplateBinding ScrollViewer.IsDeferredScrollingEnabled}"
+								   ViewportSize="{TemplateBinding ViewportSize}"
+								   Orientation="{TemplateBinding Orientation}"
+								   IsDirectionReversed="True">
+								<Track.DecreaseButton>
+									<RepeatButton Name="PART_PageUpButton" Theme="{StaticResource ModernScrollBarPageButton}" />
+								</Track.DecreaseButton>
+								<Track.IncreaseButton>
+									<RepeatButton Name="PART_PageDownButton" Theme="{StaticResource ModernScrollBarPageButton}" />
+								</Track.IncreaseButton>
+								<Thumb Theme="{StaticResource ModernScrollBarThumb}"
+									   Width="{DynamicResource ScrollBarSize}"
+									   MinHeight="{DynamicResource ScrollBarSize}" />
+							</Track>
+							<RepeatButton Name="PART_LineDownButton"
+										  Grid.Row="2"
+										  Theme="{StaticResource ModernScrollBarLineButton}"
+										  MinWidth="{DynamicResource ScrollBarSize}"
+										  Height="{DynamicResource ScrollBarSize}">
+								<PathIcon Data="M 0,0 L 4,4 L 8,0 Z" Width="8" Height="4" />
+							</RepeatButton>
+						</Grid>
+					</Border>
+				</ControlTemplate>
+			</Setter>
+		</Style>
+
+		<Style Selector="^:horizontal">
+			<Setter Property="Template">
+				<ControlTemplate>
+					<Border Name="HorizontalRoot" Background="{TemplateBinding Background}">
+						<Grid ColumnDefinitions="Auto,*,Auto">
+							<RepeatButton Name="PART_LineUpButton"
+										  Grid.Column="0"
+										  Theme="{StaticResource ModernScrollBarLineButton}"
+										  MinHeight="{DynamicResource ScrollBarSize}"
+										  Width="{DynamicResource ScrollBarSize}">
+								<PathIcon Data="M 4,0 L 0,4 L 4,8 Z" Width="4" Height="8" />
+							</RepeatButton>
+							<Track Grid.Column="1"
+								   Minimum="{TemplateBinding Minimum}"
+								   Maximum="{TemplateBinding Maximum}"
+								   Value="{TemplateBinding Value, Mode=TwoWay}"
+								   DeferThumbDrag="{TemplateBinding ScrollViewer.IsDeferredScrollingEnabled}"
+								   ViewportSize="{TemplateBinding ViewportSize}"
+								   Orientation="{TemplateBinding Orientation}">
+								<Track.DecreaseButton>
+									<RepeatButton Name="PART_PageUpButton" Theme="{StaticResource ModernScrollBarPageButton}" />
+								</Track.DecreaseButton>
+								<Track.IncreaseButton>
+									<RepeatButton Name="PART_PageDownButton" Theme="{StaticResource ModernScrollBarPageButton}" />
+								</Track.IncreaseButton>
+								<Thumb Theme="{StaticResource ModernScrollBarThumb}"
+									   Height="{DynamicResource ScrollBarSize}"
+									   MinWidth="{DynamicResource ScrollBarSize}" />
+							</Track>
+							<RepeatButton Name="PART_LineDownButton"
+										  Grid.Column="2"
+										  Theme="{StaticResource ModernScrollBarLineButton}"
+										  MinHeight="{DynamicResource ScrollBarSize}"
+										  Width="{DynamicResource ScrollBarSize}">
+								<PathIcon Data="M 0,0 L 4,4 L 0,8 Z" Width="4" Height="8" />
+							</RepeatButton>
+						</Grid>
+					</Border>
+				</ControlTemplate>
+			</Setter>
+			<Style Selector="^ /template/ Thumb /template/ Border#PART_Inner">
+				<Setter Property="Margin" Value="0,4" />
+			</Style>
+		</Style>
+	</ControlTheme>
+
+</ResourceDictionary>

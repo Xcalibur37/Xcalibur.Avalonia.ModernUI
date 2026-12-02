@@ -1,0 +1,316 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+					xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+	<ResourceDictionary.ThemeDictionaries>
+		<ResourceDictionary x:Key="Dark">
+
+			<!-- ===== ModernUI Dark palette ===== -->
+			<Color x:Key="ModernAccentColor">#1ba1e2</Color>
+			<SolidColorBrush x:Key="ModernAccentBrush" Color="#1ba1e2" />
+			<SolidColorBrush x:Key="ModernTransparent" Color="Transparent" />
+
+			<SolidColorBrush x:Key="ModernWindowBackground" Color="#252526" />
+			<SolidColorBrush x:Key="ModernWindowText" Color="#c1c1c1" />
+			<SolidColorBrush x:Key="ModernSurface" Color="#333333" />
+			<SolidColorBrush x:Key="ModernHover" Color="#3e3e42" />
+			<SolidColorBrush x:Key="ModernBorder" Color="#333333" />
+			<SolidColorBrush x:Key="ModernBorderHover" Color="#3e3e42" />
+			<SolidColorBrush x:Key="ModernText" Color="#d1d1d1" />
+			<SolidColorBrush x:Key="ModernTextSelected" Color="#d1d1d1" />
+			<SolidColorBrush x:Key="ModernTextMuted" Color="#717171" />
+			<SolidColorBrush x:Key="ModernButtonTextDisabled" Color="#515151" />
+			<SolidColorBrush x:Key="ModernInputBackgroundHover" Color="#3e3e42" />
+			<SolidColorBrush x:Key="ModernPopupBackground" Color="#252526" />
+			<SolidColorBrush x:Key="ModernSeparator" Color="#3e3e42" />
+			<SolidColorBrush x:Key="ModernProgressBackground" Color="#333333" />
+
+			<SolidColorBrush x:Key="ModernWindowBorder" Color="#1ba1e2" Opacity="0.5" />
+			<SolidColorBrush x:Key="ModernWindowBorderActive" Color="#1ba1e2" />
+			<SolidColorBrush x:Key="ModernWindowHeaderGradient" Color="Transparent" />
+
+			<SolidColorBrush x:Key="ModernMenuText" Color="#515151" />
+			<SolidColorBrush x:Key="ModernMenuTextHover" Color="#919191" />
+			<SolidColorBrush x:Key="ModernMenuTextSelected" Color="#d1d1d1" />
+			<SolidColorBrush x:Key="ModernSubMenuText" Color="#717171" />
+			<SolidColorBrush x:Key="ModernSubMenuTextHover" Color="#515151" />
+			<SolidColorBrush x:Key="ModernSubMenuTextSelected" Color="#d1d1d1" />
+
+			<SolidColorBrush x:Key="ModernLinkButtonText" Color="#717171" />
+			<SolidColorBrush x:Key="ModernLinkButtonTextHover" Color="#d1d1d1" />
+			<SolidColorBrush x:Key="ModernLinkButtonTextPressed" Color="#515151" />
+
+			<SolidColorBrush x:Key="ModernScrollBarBackground" Color="#333333" />
+			<SolidColorBrush x:Key="ModernScrollBarThumbBackground" Color="Transparent" />
+			<SolidColorBrush x:Key="ModernScrollBarThumbBackgroundHover" Color="Transparent" />
+			<SolidColorBrush x:Key="ModernScrollBarThumbBackgroundDragging" Color="Transparent" />
+			<SolidColorBrush x:Key="ModernScrollBarThumbBorder" Color="#333333" />
+			<SolidColorBrush x:Key="ModernScrollBarThumbForeground" Color="#717171" />
+			<SolidColorBrush x:Key="ModernScrollBarThumbForegroundHover" Color="#919191" />
+			<SolidColorBrush x:Key="ModernScrollBarThumbForegroundDragging" Color="#d1d1d1" />
+
+			<SolidColorBrush x:Key="ModernSliderThumb" Color="#717171" />
+			<SolidColorBrush x:Key="ModernSliderThumbHover" Color="#919191" />
+			<SolidColorBrush x:Key="ModernSliderThumbDisabled" Color="#333333" />
+
+			<!-- ===== Fluent key overrides ===== -->
+			<!-- Button / RepeatButton -->
+			<StaticResource x:Key="ButtonBackground" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ButtonBackgroundPointerOver" ResourceKey="ModernHover" />
+			<StaticResource x:Key="ButtonBackgroundPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ButtonBackgroundDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ButtonForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="ButtonForegroundPointerOver" ResourceKey="ModernText" />
+			<StaticResource x:Key="ButtonForegroundPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ButtonForegroundDisabled" ResourceKey="ModernButtonTextDisabled" />
+			<StaticResource x:Key="ButtonBorderBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="ButtonBorderBrushPointerOver" ResourceKey="ModernBorderHover" />
+			<StaticResource x:Key="ButtonBorderBrushPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ButtonBorderBrushDisabled" ResourceKey="ModernBorder" />
+
+			<StaticResource x:Key="RepeatButtonBackground" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="RepeatButtonBackgroundPointerOver" ResourceKey="ModernHover" />
+			<StaticResource x:Key="RepeatButtonBackgroundPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="RepeatButtonBackgroundDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="RepeatButtonForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="RepeatButtonForegroundPointerOver" ResourceKey="ModernText" />
+			<StaticResource x:Key="RepeatButtonForegroundPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="RepeatButtonForegroundDisabled" ResourceKey="ModernButtonTextDisabled" />
+			<StaticResource x:Key="RepeatButtonBorderBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="RepeatButtonBorderBrushPointerOver" ResourceKey="ModernBorderHover" />
+			<StaticResource x:Key="RepeatButtonBorderBrushPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="RepeatButtonBorderBrushDisabled" ResourceKey="ModernBorder" />
+
+			<!-- ToggleButton -->
+			<StaticResource x:Key="ToggleButtonBackground" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ToggleButtonBackgroundPointerOver" ResourceKey="ModernHover" />
+			<StaticResource x:Key="ToggleButtonBackgroundPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBackgroundDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ToggleButtonBackgroundChecked" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBackgroundCheckedPointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBackgroundCheckedPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBackgroundCheckedDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ToggleButtonBackgroundIndeterminate" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBackgroundIndeterminatePointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBackgroundIndeterminatePressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBackgroundIndeterminateDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ToggleButtonForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="ToggleButtonForegroundPointerOver" ResourceKey="ModernText" />
+			<StaticResource x:Key="ToggleButtonForegroundPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ToggleButtonForegroundDisabled" ResourceKey="ModernButtonTextDisabled" />
+			<StaticResource x:Key="ToggleButtonForegroundChecked" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ToggleButtonForegroundCheckedPointerOver" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ToggleButtonForegroundCheckedPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ToggleButtonForegroundCheckedDisabled" ResourceKey="ModernButtonTextDisabled" />
+			<StaticResource x:Key="ToggleButtonForegroundIndeterminate" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ToggleButtonForegroundIndeterminatePointerOver" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ToggleButtonForegroundIndeterminatePressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ToggleButtonForegroundIndeterminateDisabled" ResourceKey="ModernButtonTextDisabled" />
+			<StaticResource x:Key="ToggleButtonBorderBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="ToggleButtonBorderBrushPointerOver" ResourceKey="ModernBorderHover" />
+			<StaticResource x:Key="ToggleButtonBorderBrushPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBorderBrushDisabled" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="ToggleButtonBorderBrushChecked" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBorderBrushCheckedPointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBorderBrushCheckedPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBorderBrushCheckedDisabled" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="ToggleButtonBorderBrushIndeterminate" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBorderBrushIndeterminatePointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBorderBrushIndeterminatePressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ToggleButtonBorderBrushIndeterminateDisabled" ResourceKey="ModernBorder" />
+
+			<!-- HyperlinkButton -->
+			<StaticResource x:Key="HyperlinkButtonForeground" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="HyperlinkButtonForegroundPointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="HyperlinkButtonForegroundPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="HyperlinkButtonForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="HyperlinkButtonBackground" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="HyperlinkButtonBackgroundPointerOver" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="HyperlinkButtonBackgroundPressed" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="HyperlinkButtonBackgroundDisabled" ResourceKey="ModernTransparent" />
+
+			<!-- TextBox -->
+			<StaticResource x:Key="TextControlForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="TextControlForegroundPointerOver" ResourceKey="ModernText" />
+			<StaticResource x:Key="TextControlForegroundFocused" ResourceKey="ModernText" />
+			<StaticResource x:Key="TextControlForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="TextControlBackground" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="TextControlBackgroundPointerOver" ResourceKey="ModernInputBackgroundHover" />
+			<StaticResource x:Key="TextControlBackgroundFocused" ResourceKey="ModernInputBackgroundHover" />
+			<StaticResource x:Key="TextControlBackgroundDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="TextControlBorderBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="TextControlBorderBrushPointerOver" ResourceKey="ModernBorderHover" />
+			<StaticResource x:Key="TextControlBorderBrushFocused" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="TextControlBorderBrushDisabled" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="TextControlPlaceholderForeground" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="TextControlPlaceholderForegroundPointerOver" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="TextControlPlaceholderForegroundFocused" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="TextControlPlaceholderForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="TextControlSelectionHighlightColor" ResourceKey="ModernAccentBrush" />
+
+			<!-- ComboBox -->
+			<StaticResource x:Key="ComboBoxBackground" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ComboBoxBackgroundPointerOver" ResourceKey="ModernInputBackgroundHover" />
+			<StaticResource x:Key="ComboBoxBackgroundPressed" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ComboBoxBackgroundDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ComboBoxBackgroundUnfocused" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="ComboBoxBorderBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="ComboBoxBorderBrushPointerOver" ResourceKey="ModernBorderHover" />
+			<StaticResource x:Key="ComboBoxBorderBrushPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ComboBoxBorderBrushDisabled" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="ComboBoxBackgroundBorderBrushFocused" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ComboBoxBackgroundBorderBrushUnfocused" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="ComboBoxForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="ComboBoxForegroundFocused" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxForegroundFocusedPressed" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxPlaceHolderForeground" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="ComboBoxPlaceHolderForegroundFocusedPressed" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="ComboBoxDropDownGlyphForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxDropDownGlyphForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="ComboBoxDropDownGlyphForegroundFocused" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxDropDownGlyphForegroundFocusedPressed" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxDropDownBackground" ResourceKey="ModernPopupBackground" />
+			<StaticResource x:Key="ComboBoxDropDownBorderBrush" ResourceKey="ModernWindowBorderActive" />
+
+			<!-- ComboBoxItem -->
+			<StaticResource x:Key="ComboBoxItemBackground" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="ComboBoxItemBackgroundPointerOver" ResourceKey="ModernHover" />
+			<StaticResource x:Key="ComboBoxItemBackgroundPressed" ResourceKey="ModernHover" />
+			<StaticResource x:Key="ComboBoxItemBackgroundDisabled" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="ComboBoxItemBackgroundSelected" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ComboBoxItemBackgroundSelectedPointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ComboBoxItemBackgroundSelectedPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="ComboBoxItemBackgroundSelectedDisabled" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="ComboBoxItemForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxItemForegroundPointerOver" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxItemForegroundPressed" ResourceKey="ModernText" />
+			<StaticResource x:Key="ComboBoxItemForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="ComboBoxItemForegroundSelected" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ComboBoxItemForegroundSelectedPointerOver" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ComboBoxItemForegroundSelectedPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="ComboBoxItemForegroundSelectedDisabled" ResourceKey="ModernTextMuted" />
+
+			<!-- Slider -->
+			<StaticResource x:Key="SliderContainerBackground" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="SliderContainerBackgroundPointerOver" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="SliderContainerBackgroundPressed" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="SliderContainerBackgroundDisabled" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="SliderThumbBackground" ResourceKey="ModernSliderThumb" />
+			<StaticResource x:Key="SliderThumbBackgroundPointerOver" ResourceKey="ModernSliderThumbHover" />
+			<StaticResource x:Key="SliderThumbBackgroundPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="SliderThumbBackgroundDisabled" ResourceKey="ModernSliderThumbDisabled" />
+			<StaticResource x:Key="SliderTrackFill" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="SliderTrackFillPointerOver" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="SliderTrackFillPressed" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="SliderTrackFillDisabled" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="SliderTrackValueFill" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="SliderTrackValueFillPointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="SliderTrackValueFillPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="SliderTrackValueFillDisabled" ResourceKey="ModernSliderThumbDisabled" />
+			<StaticResource x:Key="SliderTickBarFill" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="SliderInlineTickBarFill" ResourceKey="ModernTextMuted" />
+
+			<!-- ToolTip -->
+			<StaticResource x:Key="ToolTipForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="ToolTipBackground" ResourceKey="ModernWindowBackground" />
+			<StaticResource x:Key="ToolTipBorderBrush" ResourceKey="ModernWindowBorderActive" />
+
+			<!-- Flyouts and menu flyouts -->
+			<StaticResource x:Key="FlyoutPresenterBackground" ResourceKey="ModernPopupBackground" />
+			<StaticResource x:Key="FlyoutBorderThemeBrush" ResourceKey="ModernWindowBorderActive" />
+			<StaticResource x:Key="MenuFlyoutPresenterBackground" ResourceKey="ModernPopupBackground" />
+			<StaticResource x:Key="MenuFlyoutPresenterBorderBrush" ResourceKey="ModernWindowBorderActive" />
+			<StaticResource x:Key="MenuFlyoutItemBackground" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="MenuFlyoutItemBackgroundPointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="MenuFlyoutItemBackgroundPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="MenuFlyoutItemBackgroundDisabled" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="MenuFlyoutItemForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="MenuFlyoutItemForegroundPointerOver" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="MenuFlyoutItemForegroundPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="MenuFlyoutItemForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="MenuFlyoutItemKeyboardAcceleratorTextForeground" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="MenuFlyoutItemKeyboardAcceleratorTextForegroundPointerOver" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="MenuFlyoutItemKeyboardAcceleratorTextForegroundPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="MenuFlyoutItemKeyboardAcceleratorTextForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="MenuFlyoutSubItemChevron" ResourceKey="ModernText" />
+			<StaticResource x:Key="MenuFlyoutSubItemChevronPointerOver" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="MenuFlyoutSubItemChevronPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="MenuFlyoutSubItemChevronSubMenuOpened" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="MenuFlyoutSubItemChevronDisabled" ResourceKey="ModernTextMuted" />
+
+			<!-- TreeView -->
+			<StaticResource x:Key="TreeViewItemBackground" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBackgroundPointerOver" ResourceKey="ModernHover" />
+			<StaticResource x:Key="TreeViewItemBackgroundPressed" ResourceKey="ModernHover" />
+			<StaticResource x:Key="TreeViewItemBackgroundDisabled" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBackgroundSelected" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="TreeViewItemBackgroundSelectedPointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="TreeViewItemBackgroundSelectedPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="TreeViewItemBackgroundSelectedDisabled" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="TreeViewItemForegroundPointerOver" ResourceKey="ModernText" />
+			<StaticResource x:Key="TreeViewItemForegroundPressed" ResourceKey="ModernText" />
+			<StaticResource x:Key="TreeViewItemForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="TreeViewItemForegroundSelected" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="TreeViewItemForegroundSelectedPointerOver" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="TreeViewItemForegroundSelectedPressed" ResourceKey="ModernTextSelected" />
+			<StaticResource x:Key="TreeViewItemForegroundSelectedDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="TreeViewItemBorderBrush" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBorderBrushPointerOver" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBorderBrushPressed" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBorderBrushDisabled" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBorderBrushSelected" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBorderBrushSelectedPointerOver" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBorderBrushSelectedPressed" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TreeViewItemBorderBrushSelectedDisabled" ResourceKey="ModernTransparent" />
+
+			<!-- Tab control, calendar and pickers -->
+			<StaticResource x:Key="TabControlBackground" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="CalendarViewBackground" ResourceKey="ModernPopupBackground" />
+			<StaticResource x:Key="CalendarViewBorderBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="CalendarViewForeground" ResourceKey="ModernText" />
+			<StaticResource x:Key="CalendarViewTodayForeground" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="CalendarDatePickerBackground" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="CalendarDatePickerBackgroundPointerOver" ResourceKey="ModernInputBackgroundHover" />
+			<StaticResource x:Key="CalendarDatePickerBackgroundPressed" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="CalendarDatePickerBackgroundDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="CalendarDatePickerBackgroundFocused" ResourceKey="ModernInputBackgroundHover" />
+			<StaticResource x:Key="CalendarDatePickerBorderBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="CalendarDatePickerBorderBrushPointerOver" ResourceKey="ModernBorderHover" />
+			<StaticResource x:Key="CalendarDatePickerBorderBrushPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="CalendarDatePickerBorderBrushDisabled" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="DatePickerButtonBackground" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="DatePickerButtonBackgroundPointerOver" ResourceKey="ModernInputBackgroundHover" />
+			<StaticResource x:Key="DatePickerButtonBackgroundPressed" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="DatePickerButtonBackgroundDisabled" ResourceKey="ModernSurface" />
+			<StaticResource x:Key="DatePickerButtonBorderBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="DatePickerButtonBorderBrushPointerOver" ResourceKey="ModernBorderHover" />
+			<StaticResource x:Key="DatePickerButtonBorderBrushPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="DatePickerButtonBorderBrushDisabled" ResourceKey="ModernBorder" />
+
+			<!-- Caption buttons / title bar -->
+			<StaticResource x:Key="TitleBarBackgroundBrush" ResourceKey="ModernTransparent" />
+
+			<!-- DataGrid -->
+			<StaticResource x:Key="DataGridColumnHeaderForegroundBrush" ResourceKey="ModernText" />
+			<StaticResource x:Key="DataGridColumnHeaderBackgroundBrush" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="DataGridColumnHeaderHoveredBackgroundBrush" ResourceKey="ModernHover" />
+			<StaticResource x:Key="DataGridColumnHeaderPressedBackgroundBrush" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="DataGridColumnHeaderDraggedBackgroundBrush" ResourceKey="ModernHover" />
+			<StaticResource x:Key="DataGridRowGroupHeaderBackgroundBrush" ResourceKey="ModernHover" />
+			<StaticResource x:Key="DataGridRowGroupHeaderPressedBackgroundBrush" ResourceKey="ModernHover" />
+			<StaticResource x:Key="DataGridRowGroupHeaderForegroundBrush" ResourceKey="ModernText" />
+			<StaticResource x:Key="DataGridRowGroupHeaderHoveredBackgroundBrush" ResourceKey="ModernHover" />
+			<StaticResource x:Key="DataGridRowHoveredBackgroundColor" ResourceKey="ModernHover" />
+			<StaticResource x:Key="DataGridRowSelectedBackgroundBrush" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="DataGridRowSelectedHoveredBackgroundBrush" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="DataGridRowSelectedUnfocusedBackgroundBrush" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="DataGridRowSelectedHoveredUnfocusedBackgroundBrush" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="DataGridCellFocusVisualPrimaryBrush" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="DataGridCellFocusVisualSecondaryBrush" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="DataGridGridLinesBrush" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="DataGridDetailsPresenterBackgroundBrush" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="DataGridDropLocationIndicatorBackground" ResourceKey="ModernAccentBrush" />
+
+		</ResourceDictionary>
+	</ResourceDictionary.ThemeDictionaries>
+</ResourceDictionary>

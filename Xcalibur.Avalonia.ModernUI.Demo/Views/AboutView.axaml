@@ -1,0 +1,29 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 x:Class="Xcalibur.Avalonia.ModernUI.Demo.Views.AboutView">
+	<ScrollViewer>
+		<StackPanel Margin="32,8,32,32" Spacing="12" MaxWidth="720" HorizontalAlignment="Left">
+			<TextBlock Classes="title" Text="About" />
+			<TextBlock Classes="heading2" Text="Modern UI for Avalonia" />
+			<TextBlock TextWrapping="Wrap"
+					   Text="A theme library that ports the look of Modern UI for WPF to Avalonia. Only the styling is ported: there are no custom controls, converters or navigation framework." />
+			<TextBlock Classes="small" Foreground="{DynamicResource ModernTextMuted}"
+					   Text="Built on Avalonia 12 and FluentTheme." />
+
+			<TextBlock Classes="heading2" Text="Original work" Margin="0,12,0,0" />
+			<TextBlock TextWrapping="Wrap"
+					   Text="The colours, metrics, typography and control styling are derived from Modern UI for WPF (MUI) by First Floor Software, a spin-off of XAML Spy." />
+			<StackPanel Spacing="0">
+				<HyperlinkButton Content="Modern UI for WPF on GitHub" NavigateUri="https://github.com/kozw/mui" Padding="0,4" />
+				<HyperlinkButton Content="MUI wiki and screenshots" NavigateUri="https://github.com/firstfloorsoftware/mui/wiki" Padding="0,4" />
+				<HyperlinkButton Content="XAML Spy" NavigateUri="http://xamlspy.com" Padding="0,4" />
+			</StackPanel>
+
+			<TextBlock Classes="heading2" Text="License" Margin="0,12,0,0" />
+			<TextBlock TextWrapping="Wrap"
+					   Text="Modern UI for WPF is Copyright © First Floor Software and is licensed under the Microsoft Public License (Ms-PL)." />
+			<HyperlinkButton Content="Microsoft Public License (Ms-PL)"
+							 NavigateUri="https://github.com/firstfloorsoftware/mui/blob/master/LICENSE.md" Padding="0,4" />
+		</StackPanel>
+	</ScrollViewer>
+</UserControl>

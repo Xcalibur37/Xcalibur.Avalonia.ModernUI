@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Xcalibur.Avalonia.ModernUI/Xcalibur.Avalonia.ModernUI.csproj" />
+  <Project Path="Xcalibur.Avalonia.ModernUI.Demo/Xcalibur.Avalonia.ModernUI.Demo.csproj" />
+</Solution>

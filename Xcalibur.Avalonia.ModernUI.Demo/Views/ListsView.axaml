@@ -1,0 +1,44 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 x:Class="Xcalibur.Avalonia.ModernUI.Demo.Views.ListsView">
+  <ScrollViewer>
+	<StackPanel Margin="24,8,32,32" Spacing="16">
+	  <TextBlock Classes="title" Text="Lists and trees" />
+
+	  <TextBlock Classes="heading2" Text="ListBox" />
+	  <ListBox Width="240" Height="140" HorizontalAlignment="Left" SelectedIndex="1">
+		<ListBoxItem>Item 1</ListBoxItem>
+		<ListBoxItem>Item 2</ListBoxItem>
+		<ListBoxItem>Item 3</ListBoxItem>
+		<ListBoxItem>Item 4</ListBoxItem>
+		<ListBoxItem>Item 5</ListBoxItem>
+		<ListBoxItem>Item 6</ListBoxItem>
+		<ListBoxItem IsEnabled="False">Disabled item</ListBoxItem>
+	  </ListBox>
+
+	  <TextBlock Classes="heading2" Text="Multiple selection" />
+	  <ListBox Width="240" Height="100" HorizontalAlignment="Left" SelectionMode="Multiple,Toggle">
+		<ListBoxItem>Alpha</ListBoxItem>
+		<ListBoxItem>Beta</ListBoxItem>
+		<ListBoxItem>Gamma</ListBoxItem>
+		<ListBoxItem>Delta</ListBoxItem>
+	  </ListBox>
+
+	  <TextBlock Classes="heading2" Text="TreeView" />
+	  <TreeView Width="240" Height="160" HorizontalAlignment="Left">
+		<TreeViewItem Header="Solar system" IsExpanded="True">
+		  <TreeViewItem Header="Inner planets" IsExpanded="True">
+			<TreeViewItem Header="Mercury" />
+			<TreeViewItem Header="Venus" />
+			<TreeViewItem Header="Earth" />
+			<TreeViewItem Header="Mars" />
+		  </TreeViewItem>
+		  <TreeViewItem Header="Outer planets">
+			<TreeViewItem Header="Jupiter" />
+			<TreeViewItem Header="Saturn" />
+		  </TreeViewItem>
+		</TreeViewItem>
+	  </TreeView>
+	</StackPanel>
+  </ScrollViewer>
+</UserControl>

@@ -1,0 +1,64 @@
+<Styles xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+	<Style Selector="Window">
+		<Setter Property="Background" Value="{DynamicResource ModernWindowBackground}" />
+		<Setter Property="Foreground" Value="{DynamicResource ModernWindowText}" />
+		<Setter Property="BorderThickness" Value="1" />
+		<Setter Property="BorderBrush" Value="{DynamicResource ModernWindowBorder}" />
+	</Style>
+
+	<!-- The frame is dimmed while the window is inactive and fully accented while active -->
+	<Style Selector="Window[IsActive=True]">
+		<Setter Property="BorderBrush" Value="{DynamicResource ModernWindowBorderActive}" />
+	</Style>
+
+	<Style Selector="Window[WindowState=Maximized], Window[WindowState=FullScreen]">
+		<Setter Property="BorderThickness" Value="0" />
+	</Style>
+	<Style Selector="Window[WindowState=Maximized] Border#PART_WindowFrame, Window[WindowState=FullScreen] Border#PART_WindowFrame">
+		<Setter Property="Margin" Value="0" />
+		<Setter Property="CornerRadius" Value="0" />
+	</Style>
+
+	<!-- Classic always-visible scroll bars instead of the overlay auto-hide ones -->
+	<Style Selector="ScrollViewer">
+		<Setter Property="AllowAutoHide" Value="False" />
+	</Style>
+
+	<Style Selector="TextBlock.heading1">
+		<Setter Property="FontSize" Value="30" />
+	</Style>
+	<Style Selector="TextBlock.heading2">
+		<Setter Property="FontSize" Value="16" />
+		<Setter Property="FontWeight" Value="Bold" />
+	</Style>
+	<Style Selector="TextBlock.heading3">
+		<Setter Property="FontSize" Value="13" />
+		<Setter Property="FontWeight" Value="Bold" />
+	</Style>
+	<Style Selector="TextBlock.title">
+		<Setter Property="FontFamily" Value="{DynamicResource ModernLightFontFamily}" />
+		<Setter Property="FontSize" Value="23" />
+	</Style>
+	<Style Selector="TextBlock.small">
+		<Setter Property="FontSize" Value="{DynamicResource ModernSmallFontSize}" />
+	</Style>
+	<Style Selector="TextBlock.emphasis">
+		<Setter Property="FontSize" Value="{DynamicResource ModernSmallFontSize}" />
+		<Setter Property="FontWeight" Value="Bold" />
+	</Style>
+	<Style Selector="TextBlock.fixed">
+		<Setter Property="FontFamily" Value="{DynamicResource ModernFixedFontFamily}" />
+		<Setter Property="FontSize" Value="{DynamicResource ModernFixedFontSize}" />
+	</Style>
+	<Style Selector="TextBlock.modernWindowTitle">
+		<Setter Property="FontSize" Value="9" />
+		<Setter Property="FontWeight" Value="Bold" />
+	</Style>
+
+	<Style Selector="HyperlinkButton">
+		<Setter Property="Cursor" Value="Hand" />
+	</Style>
+
+</Styles>

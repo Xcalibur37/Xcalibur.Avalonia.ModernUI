@@ -1,0 +1,14 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Xcalibur.Avalonia.ModernUI.Demo.App"
+             RequestedThemeVariant="Default">
+             <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
+
+    <Application.Resources>
+        <Bitmap x:Key="ModernWindowIcon">avares://Xcalibur.Avalonia.ModernUI.Demo/Assets/app.png</Bitmap>
+    </Application.Resources>
+
+    <Application.Styles>
+        <StyleInclude Source="avares://Xcalibur.Avalonia.ModernUI/ModernTheme.axaml" />
+    </Application.Styles>
+</Application>

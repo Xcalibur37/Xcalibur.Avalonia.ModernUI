@@ -1,0 +1,32 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 x:Class="Xcalibur.Avalonia.ModernUI.Demo.Views.HomeView">
+  <ScrollViewer>
+	<StackPanel Margin="32,8,32,32" Spacing="16" MaxWidth="720" HorizontalAlignment="Left">
+	  <TextBlock Classes="heading1" Text="Modern UI for Avalonia" />
+	  <TextBlock TextWrapping="Wrap"
+				 Text="A flat, square theme for Avalonia modelled on Modern UI for WPF. It layers on top of FluentTheme and only restyles controls: no custom controls, converters or navigation engine." />
+
+	  <TextBlock Classes="heading2" Text="Get started" />
+	  <TextBlock TextWrapping="Wrap" Text="Reference the Xcalibur.Avalonia.ModernUI library, then add one line to App.axaml:" />
+	  <Border Background="{DynamicResource ModernSurface}"
+			  BorderBrush="{DynamicResource ModernBorder}"
+			  BorderThickness="1"
+			  Padding="12">
+		<SelectableTextBlock Classes="fixed" TextWrapping="Wrap"
+							 Text="&lt;StyleInclude Source=&quot;avares://Xcalibur.Avalonia.ModernUI/ModernTheme.axaml&quot;/&gt;" />
+	  </Border>
+
+	  <TextBlock Classes="heading2" Text="What is included" />
+	  <StackPanel Spacing="4">
+		<TextBlock Text="• Light and Dark variants with the fixed #1ba1e2 accent" />
+		<TextBlock Text="• Themes for buttons, text inputs, selection controls, lists, trees, tabs, menus and scroll bars" />
+		<TextBlock Text="• DataGrid styling" />
+		<TextBlock Text="• Window chrome: accent border, header gradient and flat caption buttons" />
+		<TextBlock Text="• Typography classes: heading1, heading2, heading3, title, small, emphasis, fixed" />
+	  </StackPanel>
+
+	  <TextBlock Classes="small" Text="Use the menu above to explore the Controls, change the theme in Settings, or read About." />
+	</StackPanel>
+  </ScrollViewer>
+</UserControl>

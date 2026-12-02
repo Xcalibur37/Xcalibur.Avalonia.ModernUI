@@ -1,0 +1,18 @@
+<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		x:Class="Xcalibur.Avalonia.ModernUI.Demo.MainWindow"
+		Width="1000" Height="760"
+		ExtendClientAreaToDecorationsHint="True"
+		Icon="/Assets/app.png"
+		Title="Modern UI for Avalonia">
+	<DockPanel Margin="{Binding $parent[Window].WindowDecorationMargin}">
+		<Menu x:Name="NavMenu" DockPanel.Dock="Top" Margin="12,0,0,0">
+			<MenuItem Header="Home" Tag="Home" Click="OnNavigate" />
+			<MenuItem Header="Controls" Tag="Controls" Click="OnNavigate" />
+			<MenuItem Header="Settings" Tag="Settings" Click="OnNavigate" />
+			<MenuItem Header="About" Tag="About" Click="OnNavigate" />
+		</Menu>
+
+		<ContentControl x:Name="Host" />
+	</DockPanel>
+</Window>

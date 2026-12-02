@@ -1,0 +1,79 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+					xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+	<ControlTheme x:Key="{x:Type TabItem}" TargetType="TabItem">
+		<Setter Property="FontFamily" Value="{DynamicResource ContentControlThemeFontFamily}" />
+		<Setter Property="FontSize" Value="{DynamicResource TabItemHeaderFontSize}" />
+		<Setter Property="FontWeight" Value="Bold" />
+		<Setter Property="Background" Value="Transparent" />
+		<Setter Property="Foreground" Value="{DynamicResource ModernMenuText}" />
+		<Setter Property="Padding" Value="0" />
+		<Setter Property="Margin" Value="0,0,12,0" />
+		<Setter Property="MinHeight" Value="{DynamicResource TabItemMinHeight}" />
+		<Setter Property="VerticalContentAlignment" Value="Center" />
+		<Setter Property="Template">
+			<ControlTemplate>
+				<Border Name="PART_LayoutRoot"
+						Background="{TemplateBinding Background}"
+						Padding="{TemplateBinding Padding}">
+					<ContentPresenter Name="PART_ContentPresenter"
+									  Content="{TemplateBinding Header}"
+									  ContentTemplate="{TemplateBinding HeaderTemplate}"
+									  RecognizesAccessKey="True"
+									  HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+									  VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+				</Border>
+			</ControlTemplate>
+		</Setter>
+
+		<Style Selector="^:pointerover">
+			<Setter Property="Foreground" Value="{DynamicResource ModernMenuTextHover}" />
+		</Style>
+		<Style Selector="^:selected">
+			<Setter Property="Foreground" Value="{DynamicResource ModernMenuTextSelected}" />
+		</Style>
+		<Style Selector="^:disabled">
+			<Setter Property="Foreground" Value="{DynamicResource ModernMenuText}" />
+		</Style>
+	</ControlTheme>
+
+	<ControlTheme x:Key="{x:Type TabControl}" TargetType="TabControl">
+		<Setter Property="Margin" Value="0" />
+		<Setter Property="Padding" Value="0,8,0,0" />
+		<Setter Property="Background" Value="Transparent" />
+		<Setter Property="Template">
+			<ControlTemplate>
+				<Border BorderBrush="{TemplateBinding BorderBrush}"
+						BorderThickness="{TemplateBinding BorderThickness}"
+						Background="{TemplateBinding Background}"
+						HorizontalAlignment="{TemplateBinding HorizontalAlignment}"
+						VerticalAlignment="{TemplateBinding VerticalAlignment}">
+					<DockPanel>
+						<ItemsPresenter Name="PART_ItemsPresenter"
+										ItemsPanel="{TemplateBinding ItemsPanel}"
+										DockPanel.Dock="{TemplateBinding TabStripPlacement}" />
+						<Panel ClipToBounds="True">
+							<ContentPresenter Name="PART_SelectedContentHost2"
+											  Margin="{TemplateBinding Padding}"
+											  HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+											  VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
+											  IsVisible="False" />
+							<ContentPresenter Name="PART_SelectedContentHost"
+											  Margin="{TemplateBinding Padding}"
+											  HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+											  VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" />
+						</Panel>
+					</DockPanel>
+				</Border>
+			</ControlTemplate>
+		</Setter>
+
+		<Style Selector="^[TabStripPlacement=Left] /template/ ItemsPresenter#PART_ItemsPresenter > WrapPanel">
+			<Setter Property="Orientation" Value="Vertical" />
+		</Style>
+		<Style Selector="^[TabStripPlacement=Right] /template/ ItemsPresenter#PART_ItemsPresenter > WrapPanel">
+			<Setter Property="Orientation" Value="Vertical" />
+		</Style>
+	</ControlTheme>
+
+</ResourceDictionary>
