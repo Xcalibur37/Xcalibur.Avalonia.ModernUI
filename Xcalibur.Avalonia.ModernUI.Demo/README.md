@@ -1,6 +1,6 @@
 # Xcalibur.Avalonia.ModernUI.Demo
 
-A desktop showcase for the [`Xcalibur.Avalonia.ModernUI`](../Xcalibur.Avalonia.ModernUI/README.md) theme. Run it to see every themed control in Light and Dark, and read its source as a reference for adopting the theme in your own application.
+A desktop showcase for the [`Xcalibur.Avalonia.ModernUI`](../README.md) theme. Run it to see every themed control in Light and Dark, and read its source as a reference for adopting the theme in your own application.
 
 ## Requirements
 
@@ -134,4 +134,4 @@ For another page under **Controls**, add a `ListBoxItem` with a `Tag` in `Contro
 
 ## Credits and license
 
-The theme is derived from [Modern UI for WPF (MUI)](https://github.com/kozw/mui) by First Floor Software, licensed under the [Microsoft Public License (Ms-PL)](https://github.com/firstfloorsoftware/mui/blob/master/LICENSE.md). See the theme library's README for details. The full license text is in [LICENSE](../Xcalibur.Avalonia.ModernUI/LICENSE) and the attribution is in [NOTICE](../Xcalibur.Avalonia.ModernUI/NOTICE).
+The theme is derived from [Modern UI for WPF (MUI)](https://github.com/kozw/mui) by First Floor Software, licensed under the [Microsoft Public License (Ms-PL)](https://github.com/firstfloorsoftware/mui/blob/master/LICENSE.md). See the theme library's README for details. The full license text is in [LICENSE](../LICENSE) and the attribution is in [NOTICE](../NOTICE).

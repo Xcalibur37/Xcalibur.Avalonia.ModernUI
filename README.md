@@ -6,7 +6,7 @@ Only the **styling** is ported: flat, square controls, a fixed `#1ba1e2` accent,
 
 The theme sits on top of `FluentTheme`. It overrides Fluent's palette and resource keys, and replaces Fluent's templates with custom `ControlTheme`s only where the look differs.
 
-See the [`Xcalibur.Avalonia.ModernUI.Demo`](../Xcalibur.Avalonia.ModernUI.Demo/README.md) project for a running showcase of every themed control.
+See the [`Xcalibur.Avalonia.ModernUI.Demo`](Xcalibur.Avalonia.ModernUI.Demo/README.md) project for a running showcase of every themed control.
 
 ## Contents
 

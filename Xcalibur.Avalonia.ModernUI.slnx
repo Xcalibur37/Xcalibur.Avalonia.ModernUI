@@ -1,4 +1,10 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+    <File Path="LICENSE" />
+    <File Path="NOTICE" />
+    <File Path=".gitignore" />
+  </Folder>
   <Project Path="Xcalibur.Avalonia.ModernUI/Xcalibur.Avalonia.ModernUI.csproj" />
   <Project Path="Xcalibur.Avalonia.ModernUI.Demo/Xcalibur.Avalonia.ModernUI.Demo.csproj" />
 </Solution>
