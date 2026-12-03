@@ -46,11 +46,11 @@ Pages under **Controls**:
 
 ## How the demo uses the theme
 
-**1. One include in `App.axaml`.** No `FluentTheme` entry is needed, because the theme loads it:
+**1. One element in `App.axaml`.** No `FluentTheme` entry is needed, because the theme loads it:
 
 ```xml
 <Application.Styles>
-	<StyleInclude Source="avares://Xcalibur.Avalonia.ModernUI/ModernTheme.axaml" />
+	<ModernUITheme />
 </Application.Styles>
 ```
 

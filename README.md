@@ -52,7 +52,7 @@ See the [`Xcalibur.Avalonia.ModernUI.Demo`](Xcalibur.Avalonia.ModernUI.Demo/READ
    <ProjectReference Include="..\Xcalibur.Avalonia.ModernUI\Xcalibur.Avalonia.ModernUI.csproj" />
    ```
 
-2. Replace `FluentTheme` in `App.axaml` with the single theme include. The theme already loads `FluentTheme` itself, so do not add it a second time.
+2. Replace `FluentTheme` in `App.axaml` with `<ModernUITheme />`. The theme already loads `FluentTheme` itself, so do not add it a second time.
 
    ```xml
    <Application xmlns="https://github.com/avaloniaui"
@@ -61,9 +61,15 @@ See the [`Xcalibur.Avalonia.ModernUI.Demo`](Xcalibur.Avalonia.ModernUI.Demo/READ
 				RequestedThemeVariant="Default">
 
 	   <Application.Styles>
-		   <StyleInclude Source="avares://Xcalibur.Avalonia.ModernUI/ModernTheme.axaml" />
+		   <ModernUITheme />
 	   </Application.Styles>
    </Application>
+   ```
+
+   `ModernUITheme` is in the default Avalonia XML namespace, so it needs no prefix. If you prefer an explicit include, this is equivalent:
+
+   ```xml
+   <StyleInclude Source="avares://Xcalibur.Avalonia.ModernUI/ModernTheme.axaml" />
    ```
 
 3. Run the app. Light or Dark is picked from `RequestedThemeVariant` (`Default` follows the system).
@@ -248,6 +254,7 @@ Non-themed (shared) resources, defined in `Resources/Shared.axaml`:
 
 ```
 Xcalibur.Avalonia.ModernUI/
+├── ModernUITheme.cs             The <ModernUITheme /> element (loads ModernTheme.axaml)
 ├── ModernTheme.axaml            Root theme: FluentTheme + palettes, DataGrid, and all includes below
 ├── Resources/
 │   ├── Shared.axaml             Fonts, sizes and metrics (not theme specific)

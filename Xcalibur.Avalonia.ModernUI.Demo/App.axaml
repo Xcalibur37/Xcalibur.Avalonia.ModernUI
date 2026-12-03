@@ -9,6 +9,6 @@
     </Application.Resources>
 
     <Application.Styles>
-        <StyleInclude Source="avares://Xcalibur.Avalonia.ModernUI/ModernTheme.axaml" />
+        <ModernUITheme />
     </Application.Styles>
 </Application>

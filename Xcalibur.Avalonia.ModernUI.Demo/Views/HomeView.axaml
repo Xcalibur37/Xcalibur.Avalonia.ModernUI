@@ -14,7 +14,7 @@
 			  BorderThickness="1"
 			  Padding="12">
 		<SelectableTextBlock Classes="fixed" TextWrapping="Wrap"
-							 Text="&lt;StyleInclude Source=&quot;avares://Xcalibur.Avalonia.ModernUI/ModernTheme.axaml&quot;/&gt;" />
+							 Text="&lt;ModernUITheme /&gt;" />
 	  </Border>
 
 	  <TextBlock Classes="heading2" Text="What is included" />
