@@ -2,7 +2,7 @@
 
 A desktop showcase for the [`Xcalibur.Avalonia.ModernUI`](../README.md) theme. Run it to see every themed control in Light and Dark, and read its source as a reference for adopting the theme in your own application.
 
-<a href="../samples/sample-demo.png"><img src="../samples/sample-demo.png" alt="Screenshot of the Xcalibur.Avalonia.ModernUI demo application (click for full size)" width="480"></a>
+<a href="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo.png"><img src="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo.png" alt="Screenshot of the Xcalibur.Avalonia.ModernUI demo application (click for full size)" width="480"></a>
 
 ## Requirements
 
@@ -41,7 +41,7 @@ Pages under **Controls**:
 | Input | TextBox (placeholder, disabled, password, multi-line), ComboBox, Slider, ProgressBar, CalendarDatePicker and DatePicker |
 | Lists and trees | ListBox (single and multiple selection) and TreeView |
 | Tabs | TabControl with Modern UI headers |
-| Data grid | DataGrid with sample data |
+| Tables | TableView (the recommended control, with click-to-sort headers) and the deprecated DataGrid, side by side with the same data |
 | Popups | ToolTip, ContextMenu (with a sub-menu) and Flyout |
 
 ## How the demo uses the theme
@@ -109,7 +109,7 @@ Xcalibur.Avalonia.ModernUI.Demo/
 	├── InputView.axaml
 	├── ListsView.axaml
 	├── TabsView.axaml
-	├── DataView.axaml
+	├── DataView.axaml         Tables page: TableView (with sorting) and DataGrid
 	├── PopupsView.axaml
 	├── SettingsView.axaml
 	├── AboutView.axaml
@@ -124,6 +124,14 @@ Xcalibur.Avalonia.ModernUI.Demo/
 
 For another page under **Controls**, add a `ListBoxItem` with a `Tag` in `ControlsView.axaml` and a matching case in its `Create` switch.
 
+## Sorting a TableView
+
+`TableView` has no built-in column sorting, unlike the `DataGrid`. The **Tables** page adds it in `DataView` (in `Views/Views.cs`):
+
+1. Handle `PointerReleased` on the table and find the clicked `TableViewColumnHeader` (ignoring the column resizer `Thumb`).
+2. Work out the column from `header.Column` and cycle ascending, descending, then the original order.
+3. Re-assign `ItemsSource` to the sorted list, and add a ▲ or ▼ to the column `Header` text.
+
 ## Packages
 
 | Package | Version |
@@ -132,7 +140,7 @@ For another page under **Controls**, add a `ListBoxItem` with a `Tag` in `Contro
 | Avalonia.Fonts.Inter | 12.2.1 |
 | AvaloniaUI.DiagnosticsSupport (Debug only) | 2.2.3 |
 
-`Avalonia.Controls.DataGrid` comes in through the theme library.
+`Avalonia.Controls.DataGrid` comes in through the theme library. `TableView` is part of core Avalonia (12.1 and later), so it needs no extra package.
 
 ## Credits and license
 

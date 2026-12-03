@@ -64,6 +64,7 @@
 				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/ListBox.axaml" />
 				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/ScrollBar.axaml" />
 				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/TabControl.axaml" />
+				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/TableView.axaml" />
 				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/Menu.axaml" />
 				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/Window.axaml" />
 				<ResourceInclude Source="avares://Xcalibur.Avalonia.ModernUI/Controls/WindowDecorations.axaml" />

@@ -1,12 +1,35 @@
 <UserControl xmlns="https://github.com/avaloniaui"
 			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-			 x:Class="Xcalibur.Avalonia.ModernUI.Demo.Views.DataView">
-  <DockPanel Margin="24,8,32,32">
-	<TextBlock DockPanel.Dock="Top" Classes="title" Text="Data grid" Margin="0,0,0,16" />
-	<DataGrid x:Name="Grid"
-			  AutoGenerateColumns="True"
-			  IsReadOnly="True"
-			  CanUserSortColumns="True"
-			  GridLinesVisibility="Horizontal" />
-  </DockPanel>
+			 x:Class="Xcalibur.Avalonia.ModernUI.Demo.Views.DataView"
+			 x:CompileBindings="False">
+  <ScrollViewer>
+	<StackPanel Margin="24,8,32,32" Spacing="16">
+	  <TextBlock Classes="title" Text="Tables" />
+
+	  <StackPanel Spacing="4">
+		<TextBlock Classes="heading2" Text="TableView" />
+		<TextBlock Classes="small" TextWrapping="Wrap"
+				   Text="Read-only tabular data. Part of Avalonia.Controls since 12.1 and the recommended replacement for the DataGrid. Click a column header to sort (ascending, descending, then original order); TableView has no built-in sorting, so this demo sorts the bound list in code." />
+	  </StackPanel>
+	  <TableView x:Name="Table" Height="300" SelectionMode="Single">
+		<TableView.Columns>
+		  <TableViewColumn Header="Name" Width="2*" Binding="{Binding Name}" />
+		  <TableViewColumn Header="DistanceAu" Width="*" Binding="{Binding DistanceAu}" />
+		  <TableViewColumn Header="DiameterKm" Width="*" Binding="{Binding DiameterKm}" />
+		</TableView.Columns>
+	  </TableView>
+
+	  <StackPanel Spacing="4">
+		<TextBlock Classes="heading2" Text="DataGrid (deprecated)" />
+		<TextBlock Classes="small" TextWrapping="Wrap"
+				   Text="Avalonia.Controls.DataGrid is deprecated but still themed, for existing applications." />
+	  </StackPanel>
+	  <DataGrid x:Name="Grid"
+				Height="300"
+				AutoGenerateColumns="True"
+				IsReadOnly="True"
+				CanUserSortColumns="True"
+				GridLinesVisibility="Horizontal" />
+	</StackPanel>
+  </ScrollViewer>
 </UserControl>

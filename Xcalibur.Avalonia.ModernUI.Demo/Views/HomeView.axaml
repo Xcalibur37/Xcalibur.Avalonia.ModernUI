@@ -21,7 +21,7 @@
 	  <StackPanel Spacing="4">
 		<TextBlock Text="• Light and Dark variants with the fixed #1ba1e2 accent" />
 		<TextBlock Text="• Themes for buttons, text inputs, selection controls, lists, trees, tabs, menus and scroll bars" />
-		<TextBlock Text="• DataGrid styling" />
+		<TextBlock Text="• TableView and DataGrid styling" />
 		<TextBlock Text="• Window chrome: accent border, header gradient and flat caption buttons" />
 		<TextBlock Text="• Typography classes: heading1, heading2, heading3, title, small, emphasis, fixed" />
 	  </StackPanel>

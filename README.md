@@ -2,15 +2,15 @@
 
 A theme library that brings the look of [Modern UI for WPF (MUI)](https://github.com/kozw/mui) to [Avalonia](https://avaloniaui.net/).
 
-<a href="samples/sample-demo.png"><img src="samples/sample-demo.png" alt="Xcalibur.Avalonia.ModernUI applied to the demo application (click for full size)" width="480"></a>
+<a href="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo.png"><img src="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo.png" alt="Xcalibur.Avalonia.ModernUI applied to the demo application (click for full size)" width="480"></a>
 
-<a href="samples/sample-demo-2.png"><img src="samples/sample-demo-2.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 2 (click for full size)" width="480"></a>
+<a href="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo-2.png"><img src="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo-2.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 2 (click for full size)" width="480"></a>
 
-<a href="samples/sample-demo-3.png"><img src="samples/sample-demo-3.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 3 (click for full size)" width="480"></a>
+<a href="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo-3.png"><img src="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo-3.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 3 (click for full size)" width="480"></a>
 
-<a href="samples/sample-demo-4.png"><img src="samples/sample-demo-4.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 4 (click for full size)" width="480"></a>
+<a href="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo-4.png"><img src="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo-4.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 4 (click for full size)" width="480"></a>
 
-<a href="samples/sample-demo-5.png"><img src="samples/sample-demo-5.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 5 (click for full size)" width="480"></a>
+<a href="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo-5.png"><img src="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo-5.png" alt="Xcalibur.Avalonia.ModernUI demo application, screenshot 5 (click for full size)" width="480"></a>
 
 Only the **styling** is ported: flat, square controls, a fixed `#1ba1e2` accent, Segoe UI typography and Light/Dark variants. There are no custom controls, no BBCode, no converters and no navigation framework. Everything is a standard Avalonia control that has been restyled.
 
@@ -74,7 +74,7 @@ The theme restyles Avalonia's drawn window decorations (`WindowDrawnDecorations`
 
 - a 1px accent frame drawn by the `Window` template: 50% accent while the window is inactive, full accent while active, and none when maximized or full screen. On Windows it sits 1px below the top edge, because Windows paints its own line over the top row, and has an 8px corner radius to follow the rounded corners of Windows 11. Override the `ModernWindowCornerRadius` resource (for example to `0` on Windows 10) and `ModernWindowFrameMargin` to change this,
 - a faint accent header gradient across the top 96px (Light only), also drawn by the `Window` template,
-- flat caption buttons (minimize, maximize/restore, full screen, close) coloured with the link-button colours,
+- flat caption buttons (minimize, maximize/restore, full screen, close) coloured with the link-button colours, with a grey hover background, an accent pressed background and a red pressed state for close,
 - a small bold window title, with an optional application icon to its left (16x16, 8px gap).
 
 To use it, extend the client area into the title bar and push your content below it:
@@ -141,6 +141,7 @@ These controls keep Fluent's template. The Fluent template already matches Moder
 | `TreeView` / `TreeViewItem` | Selection and hover colours |
 | `Calendar`, `CalendarDatePicker`, `DatePicker` | Colours |
 | `DataGrid` | Header, row, cell, grid line and selection colours |
+| `TableView` | Header, row and cell colours, 32px rows and horizontal grid lines, matching the DataGrid look |
 
 ### Global defaults
 
@@ -215,16 +216,17 @@ All Modern UI colours are exposed as brushes. Use them with `DynamicResource` so
 
 | Group | Keys |
 |-------|------|
-| Accent | `ModernAccentColor`, `ModernAccentBrush` |
+| Accent | `ModernAccentBrush` |
 | Surfaces | `ModernWindowBackground`, `ModernSurface`, `ModernHover`, `ModernPopupBackground`, `ModernInputBackgroundHover` |
 | Borders | `ModernBorder`, `ModernBorderHover`, `ModernSeparator` |
 | Text | `ModernWindowText`, `ModernText`, `ModernTextSelected`, `ModernTextMuted`, `ModernButtonTextDisabled` |
 | Window | `ModernWindowBorder`, `ModernWindowBorderActive`, `ModernWindowHeaderGradient` |
-| Menu | `ModernMenuText`, `ModernMenuTextHover`, `ModernMenuTextSelected`, `ModernSubMenuText`, `ModernSubMenuTextHover`, `ModernSubMenuTextSelected` |
+| Menu | `ModernMenuText`, `ModernMenuTextHover`, `ModernMenuTextSelected` |
 | Links | `ModernLinkButtonText`, `ModernLinkButtonTextHover`, `ModernLinkButtonTextPressed` |
+| Caption buttons | `ModernCaptionButtonBackgroundHover`, `ModernCaptionButtonForegroundHover`, `ModernCaptionButtonForegroundPressed`, `ModernCloseButtonBackgroundPressed`, `ModernCloseButtonForegroundPressed` |
 | Scroll bar | `ModernScrollBarBackground`, `ModernScrollBarThumbBackground`, `ModernScrollBarThumbBackgroundHover`, `ModernScrollBarThumbBackgroundDragging`, `ModernScrollBarThumbBorder`, `ModernScrollBarThumbForeground`, `ModernScrollBarThumbForegroundHover`, `ModernScrollBarThumbForegroundDragging` |
 | Slider | `ModernSliderThumb`, `ModernSliderThumbHover`, `ModernSliderThumbDisabled` |
-| Progress | `ModernProgressBackground` |
+| TableView | Themed through the Fluent `TableViewRow*` and `TableViewColumnHeaderSeparatorBackground` keys, which are mapped to the Modern brushes above |
 
 Non-themed (shared) resources, defined in `Resources/Shared.axaml`:
 
@@ -256,11 +258,12 @@ Xcalibur.Avalonia.ModernUI/
 │   ├── ListBox.axaml
 │   ├── ScrollBar.axaml
 │   ├── TabControl.axaml
+│   ├── TableView.axaml          TableView and its header strip, styled like the DataGrid
 │   ├── Menu.axaml               Menu, top-level MenuItem, Separator, GridSplitter
 │   ├── Window.axaml             Window template: header gradient and accent frame
 │   └── WindowDecorations.axaml  Title bar, icon, caption buttons and drop shadow
 └── Styles/
-	└── ModernStyles.axaml       Window defaults, scroll viewer, typography classes
+	└── ModernStyles.axaml       Window defaults, scroll viewer, typography classes, TableView row lines
 ```
 
 How it fits together, in the order `ModernTheme.axaml` loads it:
@@ -289,7 +292,7 @@ To restyle one control without forking the library, give it its own `Theme` or a
 - **Fixed accent.** There is no runtime accent picker.
 - **Segoe UI.** It is a Windows font. On other platforms the theme falls back to the default font family.
 - **Scroll bars.** The overlay/auto-hide behaviour is disabled for `ScrollViewer`, so bars are always visible, as in Modern UI.
-- **DataGrid is deprecated.** `Avalonia.Controls.DataGrid` is marked deprecated by the Avalonia team and receives only bug fixes. It is still styled here, but may be made optional in future.
+- **DataGrid is deprecated.** `Avalonia.Controls.DataGrid` is marked deprecated by the Avalonia team and receives only bug fixes. It is still styled here, but may be made optional in future. `TableView` (part of core Avalonia from 12.1) is the recommended replacement for read-only data and is styled to look the same. It has no built-in column sorting; the demo shows how to add it.
 - **Not ported.** Modern UI for WPF's own controls (`ModernWindow`, `ModernFrame`, `ModernTab`, `ModernButton`, `ModernDialog`, `BBCodeBlock`, `ModernProgressRing` and so on), its navigation framework and its runtime appearance manager.
 
 ## Credits and license

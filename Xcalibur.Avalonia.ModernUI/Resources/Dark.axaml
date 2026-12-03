@@ -4,7 +4,6 @@
 		<ResourceDictionary x:Key="Dark">
 
 			<!-- ===== ModernUI Dark palette ===== -->
-			<Color x:Key="ModernAccentColor">#1ba1e2</Color>
 			<SolidColorBrush x:Key="ModernAccentBrush" Color="#1ba1e2" />
 			<SolidColorBrush x:Key="ModernTransparent" Color="Transparent" />
 
@@ -21,7 +20,6 @@
 			<SolidColorBrush x:Key="ModernInputBackgroundHover" Color="#3e3e42" />
 			<SolidColorBrush x:Key="ModernPopupBackground" Color="#252526" />
 			<SolidColorBrush x:Key="ModernSeparator" Color="#3e3e42" />
-			<SolidColorBrush x:Key="ModernProgressBackground" Color="#333333" />
 
 			<SolidColorBrush x:Key="ModernWindowBorder" Color="#1ba1e2" Opacity="0.5" />
 			<SolidColorBrush x:Key="ModernWindowBorderActive" Color="#1ba1e2" />
@@ -30,13 +28,16 @@
 			<SolidColorBrush x:Key="ModernMenuText" Color="#515151" />
 			<SolidColorBrush x:Key="ModernMenuTextHover" Color="#919191" />
 			<SolidColorBrush x:Key="ModernMenuTextSelected" Color="#d1d1d1" />
-			<SolidColorBrush x:Key="ModernSubMenuText" Color="#717171" />
-			<SolidColorBrush x:Key="ModernSubMenuTextHover" Color="#515151" />
-			<SolidColorBrush x:Key="ModernSubMenuTextSelected" Color="#d1d1d1" />
 
 			<SolidColorBrush x:Key="ModernLinkButtonText" Color="#717171" />
 			<SolidColorBrush x:Key="ModernLinkButtonTextHover" Color="#d1d1d1" />
 			<SolidColorBrush x:Key="ModernLinkButtonTextPressed" Color="#515151" />
+			<!-- Title-bar system buttons (upstream 1.0.6+) -->
+			<SolidColorBrush x:Key="ModernCaptionButtonBackgroundHover" Color="#3e3e42" />
+			<SolidColorBrush x:Key="ModernCaptionButtonForegroundHover" Color="#d1d1d1" />
+			<SolidColorBrush x:Key="ModernCaptionButtonForegroundPressed" Color="#d1d1d1" />
+			<SolidColorBrush x:Key="ModernCloseButtonBackgroundPressed" Color="#e51400" />
+			<SolidColorBrush x:Key="ModernCloseButtonForegroundPressed" Color="White" />
 
 			<SolidColorBrush x:Key="ModernScrollBarBackground" Color="#333333" />
 			<SolidColorBrush x:Key="ModernScrollBarThumbBackground" Color="Transparent" />
@@ -310,6 +311,21 @@
 			<StaticResource x:Key="DataGridGridLinesBrush" ResourceKey="ModernBorder" />
 			<StaticResource x:Key="DataGridDetailsPresenterBackgroundBrush" ResourceKey="ModernTransparent" />
 			<StaticResource x:Key="DataGridDropLocationIndicatorBackground" ResourceKey="ModernAccentBrush" />
+			<!-- TableView (matches the DataGrid look) -->
+			<StaticResource x:Key="TableViewColumnHeaderSeparatorBackground" ResourceKey="ModernBorder" />
+			<StaticResource x:Key="TableViewRowBackground" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TableViewRowBackgroundDisabled" ResourceKey="ModernTransparent" />
+			<StaticResource x:Key="TableViewRowForegroundDisabled" ResourceKey="ModernTextMuted" />
+			<StaticResource x:Key="TableViewRowBackgroundPointerOver" ResourceKey="ModernHover" />
+			<StaticResource x:Key="TableViewRowForegroundPointerOver" ResourceKey="ModernText" />
+			<StaticResource x:Key="TableViewRowBackgroundPressed" ResourceKey="ModernHover" />
+			<StaticResource x:Key="TableViewRowForegroundPressed" ResourceKey="ModernText" />
+			<StaticResource x:Key="TableViewRowBackgroundSelected" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="TableViewRowForegroundSelected" ResourceKey="ModernText" />
+			<StaticResource x:Key="TableViewRowBackgroundSelectedPointerOver" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="TableViewRowForegroundSelectedPointerOver" ResourceKey="ModernText" />
+			<StaticResource x:Key="TableViewRowBackgroundSelectedPressed" ResourceKey="ModernAccentBrush" />
+			<StaticResource x:Key="TableViewRowForegroundSelectedPressed" ResourceKey="ModernText" />
 
 		</ResourceDictionary>
 	</ResourceDictionary.ThemeDictionaries>

@@ -12,15 +12,21 @@
 		<Setter Property="Template">
 			<ControlTemplate>
 				<ContentPresenter Name="PART_ContentPresenter"
-								  Background="Transparent"
+								  Background="{TemplateBinding Background}"
 								  Content="{TemplateBinding Content}" />
 			</ControlTemplate>
 		</Setter>
 		<Style Selector="^:pointerover">
-			<Setter Property="Foreground" Value="{DynamicResource ModernLinkButtonTextHover}" />
+			<Setter Property="Background" Value="{DynamicResource ModernCaptionButtonBackgroundHover}" />
+			<Setter Property="Foreground" Value="{DynamicResource ModernCaptionButtonForegroundHover}" />
 		</Style>
 		<Style Selector="^:pressed">
-			<Setter Property="Foreground" Value="{DynamicResource ModernLinkButtonTextPressed}" />
+			<Setter Property="Background" Value="{DynamicResource ModernAccentBrush}" />
+			<Setter Property="Foreground" Value="{DynamicResource ModernCaptionButtonForegroundPressed}" />
+		</Style>
+		<Style Selector="^.close:pressed">
+			<Setter Property="Background" Value="{DynamicResource ModernCloseButtonBackgroundPressed}" />
+			<Setter Property="Foreground" Value="{DynamicResource ModernCloseButtonForegroundPressed}" />
 		</Style>
 	</ControlTheme>
 
@@ -109,6 +115,7 @@
 									</Viewbox>
 								</Button>
 								<Button x:Name="PART_CloseButton"
+										Classes="close"
 										Theme="{StaticResource ModernDrawnCaptionButton}"
 										WindowDecorationProperties.ElementRole="CloseButton">
 									<Viewbox Width="11" Margin="2">
@@ -153,6 +160,7 @@
 									</Viewbox>
 								</Button>
 								<Button x:Name="PART_PopoverCloseButton"
+										Classes="close"
 										Theme="{StaticResource ModernDrawnCaptionButton}"
 										WindowDecorationProperties.ElementRole="CloseButton">
 									<Viewbox Width="11" Margin="2">
