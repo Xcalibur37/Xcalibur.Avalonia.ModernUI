@@ -2,7 +2,7 @@
 
 A desktop showcase for the [`Xcalibur.Avalonia.ModernUI`](../README.md) theme. Run it to see every themed control in Light and Dark, and read its source as a reference for adopting the theme in your own application.
 
-<a href="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo.png"><img src="https://github.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/blob/main/samples/sample-demo.png" alt="Screenshot of the Xcalibur.Avalonia.ModernUI demo application (click for full size)" width="480"></a>
+[![Screenshot of the Xcalibur.Avalonia.ModernUI demo application (click for full size)](https://raw.githubusercontent.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/main/samples/sample-demo.png)](https://raw.githubusercontent.com/Xcalibur37/Xcalibur.Avalonia.ModernUI/main/samples/sample-demo.png)
 
 ## Requirements
 
